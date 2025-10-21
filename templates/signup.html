@@ -1,0 +1,56 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+<body>
+<div class="signup-login">
+    <div class="signup-box">
+        <form method="post">
+            {% csrf_token %}
+            <div class="heading">
+                SIGN UP
+            </div>
+            <div class="line"></div>
+            <div class="field">
+                <b>Username</b>
+                <input type="text" required class="inp" placeholder="Enter your username" name="fnm">
+            </div>
+            <div class="field">
+                <b>Email</b>
+                <input type="email" required class="inp" placeholder="Enter your Email" name="email"> 
+            </div>
+            <div class="field">
+                <b>Password</b>
+                <input type="password" class="inp" placeholder="Enter your password" name="pwd" required>
+            </div>
+            <div class="field">
+                <input type="submit" value="Sign Up" class="submit-button">
+            </div>
+        </form>
+        <div class="field">
+            <b>Already have an account?</b>
+            <br>
+            <a class="anc"href="/login">Login</a>
+
+        </div>
+        
+
+
+    </div>
+</div>
+
+</body>
+</html>
+
+
